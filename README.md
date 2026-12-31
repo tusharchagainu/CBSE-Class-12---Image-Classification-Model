@@ -7,7 +7,7 @@
 [Open Image Classification Model](https://imageclassificationmodel-cbse12th.netlify.app)
 
 ## Project Team
-- Tushar – Project Leader
+- Tushar – Lead Developer & Project Leader
 - Vansh – Information Researcher
 - Kaashvi – Data Expert
 - Shanvi – Documentation Assistant
